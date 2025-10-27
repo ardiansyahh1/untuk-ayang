@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi Bucin untuk Pacar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Konten sama seperti sebelumnya -->
+    <div class="container">
+        <!-- Hearts Background -->
+        <div class="heart" style="top: 10%; left: 5%; animation-delay: 0s;"></div>
+        <div class="heart" style="top: 20%; right: 10%; animation-delay: 1s;"></div>
+        <div class="heart" style="bottom: 15%; left: 15%; animation-delay: 2s;"></div>
+        <div class="heart" style="bottom: 25%; right: 5%; animation-delay: 3s;"></div>
+        
+        <header>
+            <h1>Untuk Pacarku Tersayang</h1>
+            <p class="subtitle">Setiap detik bersamamu adalah anugerah terindah</p>
+        </header>
+        
+        <div class="content">
+            <div class="card" id="memoryCard">
+                <h3>Kenangan Indah</h3>
+                <p>Klik untuk melihat kenangan manis kita bersama</p>
+            </div>
+            
+            <div class="card" id="messageCard">
+                <h3>Pesan Cinta</h3>
+                <p>Klik untuk membaca pesan cinta spesial untukmu</p>
+            </div>
+            
+            <div class="card" id="countdownCard">
+                <h3>Hitung Mundur</h3>
+                <p>Berapa lama kita sudah bersama</p>
+            </div>
+            
+            <div class="card" id="promiseCard">
+                <h3>Janji Kita</h3>
+                <p>Janji-janji manis yang ingin kita wujudkan bersama</p>
+            </div>
+        </div>
+        
+        <div class="message-box">
+            <h3>Pesan Cinta Hari Ini</h3>
+            <div id="loveMessage">
+                "Kamu adalah alasan senyumku setiap hari. Aku bersyukur memiliki seseorang seperti kamu dalam hidupku."
+            </div>
+            <button class="btn" id="newMessageBtn">Pesan Baru</button>
+        </div>
+        
+        <div class="music-player">
+            <h3>Lagu Romantis Kita</h3>
+            <audio id="loveSong" controls>
+                <source src="bergema_sampai_selamanya.mpeg" type="audio/mpeg">
+                Browser Anda tidak mendukung elemen audio.
+            </audio>
+            <div class="music-controls">
+                <button class="btn" id="playBtn">Putar</button>
+                <button class="btn" id="pauseBtn">Jeda</button>
+                <button class="btn" id="volumeUp">+ Volume</button>
+                <button class="btn" id="volumeDown">- Volume</button>
+            </div>
+        </div>
+        
+        <div class="countdown">
+            <div class="countdown-item">
+                <div class="countdown-number" id="days">0</div>
+                <div class="countdown-label">Hari</div>
+            </div>
+            <div class="countdown-item">
+                <div class="countdown-number" id="hours">0</div>
+                <div class="countdown-label">Jam</div>
+            </div>
+            <div class="countdown-item">
+                <div class="countdown-number" id="minutes">0</div>
+                <div class="countdown-label">Menit</div>
+            </div>
+            <div class="countdown-item">
+                <div class="countdown-number" id="seconds">0</div>
+                <div class="countdown-label">Detik</div>
+            </div>
+        </div>
+        
+        <h3>ini foto kenangan kita❤️</h3>
+        <div class="photo-gallery">
+            <div class="photo-item" data-image="1">
+                <img src="foto/foto1.jpeg" alt="foto kenangan 1">
+            </div>
+            <div class="photo-item" data-image="2">
+                <img src="foto/foto2.jpeg" alt="Foto Kenangan 2">
+            </div>
+            <div class="photo-item" data-image="3">
+                <img src="foto/foto3.jpeg" alt="Foto Kenangan 3">
+            </div>
+            <div class="photo-item" data-image="4">
+                <img src="foto/foto4.jpeg" alt="Foto Kenangan 4">
+            </div>
+             <div class="photo-item" data-image="5">
+                <img src="foto/foto5.jpeg" alt="Foto Kenangan 5">
+            </div>
+             <div class="photo-item" data-image="6">
+                <img src="foto/foto6.jpeg" alt="Foto Kenangan 6">
+            </div>
+             <div class="photo-item" data-image="7">
+                <img src="foto/foto7.jpeg" alt="Foto Kenangan 7">
+            </div>
+             <div class="photo-item" data-image="8">
+                <img src="foto/foto8.jpeg" alt="Foto Kenangan 8">
+            </div>
+             <div class="photo-item" data-image="9">
+                <img src="foto/foto9.jpeg" alt="Foto Kenangan 9">
+            </div>
+             <div class="photo-item" data-image="10">
+                <img src="foto/foto10.jpeg" alt="Foto Kenangan 10">
+            </div>
+             <div class="photo-item" data-image="11">
+                <img src="foto/foto11.jpeg" alt="Foto Kenangan 11">
+            </div>
+             <div class="photo-item" data-image="12">
+                <img src="foto/foto12.jpeg" alt="Foto Kenangan 12">
+            </div>
+             <div class="photo-item" data-image="13">
+                <img src="foto/foto13.jpeg" alt="Foto Kenangan 13">
+            </div>
+             <div class="photo-item" data-image="14">
+                <img src="foto/foto14.jpeg" alt="Foto Kenangan 14">
+            </div>
+             <div class="photo-item" data-image="15">
+                <img src="foto/foto15.jpeg" alt="Foto Kenangan 15">
+            </div>
+             <div class="photo-item" data-image="16">
+                <img src="foto/foto16.jpeg" alt="Foto Kenangan 16">
+            </div>
+             <div class="photo-item" data-image="17">
+                <img src="foto/foto17.jpeg" alt="Foto Kenangan 17">
+            </div>
+             <div class="photo-item" data-image="18">
+                <img src="foto/foto18.jpeg" alt="Foto Kenangan 18">
+            </div>
+             <div class="photo-item" data-image="19">
+                <img src="foto/foto19.jpeg" alt="Foto Kenangan 19">
+            </div>
+             <div class="photo-item" data-image="20">
+                <img src="foto/foto20.jpeg" alt="Foto Kenangan 20">
+            </div>
+             <div class="photo-item" data-image="21">
+                <img src="foto/foto21.jpeg" alt="Foto Kenangan 21">
+            </div>
+             <div class="photo-item" data-image="22">
+                <img src="foto/foto22.jpeg" alt="Foto Kenangan 22">
+            </div>
+             <div class="photo-item" data-image="23">
+                <img src="foto/foto23.jpeg" alt="Foto Kenangan 23">
+            </div>
+             <div class="photo-item" data-image="24">
+                <img src="foto/foto24.jpeg" alt="Foto Kenangan 24">
+            </div>
+        </div>
+        
+        <div class="secret-message">
+            <button class="btn" id="secretBtn">Pesan Rahasia</button>
+        </div>
+        
+        <footer>
+            <p>Dibuat dengan ❤️ khusus untukmu | Apricia Nayla Tri Andini| I will always love you</p>
+        </footer>
+    </div>
+    
+    <!-- Modal untuk foto -->
+    <div class="modal" id="photoModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <img id="modalImage" src="" alt="Foto Kenangan" style="width: 100%; border-radius: 10px;">
+            <p id="modalCaption" style="margin-top: 15px;"></p>
+        </div>
+    </div>
+    
+    <!-- Modal untuk pesan -->
+    <div class="modal" id="messageModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3 style="color: #ff4081; margin-bottom: 15px;">Pesan Cinta Spesial</h3>
+            <p id="modalMessage" style="line-height: 1.6; font-size: 1.1rem;"></p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
